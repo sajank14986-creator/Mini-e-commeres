@@ -2,121 +2,105 @@ import React, { useState } from 'react'
 import { GrAdd } from "react-icons/gr";
 import { GrClose } from "react-icons/gr";
 import { Link } from 'react-router';
-import ram from "../../assets/ram.jpg";
-import shiva from "../../assets/shiva.jpeg";
-import pratiyush from "../../assets/pratiyush.jpg";
-import aditya from "../../assets/aditya.jpg";
-
 
 const FAQs = [
   {
     id: 1,
-    question: "Why is my roommate always sleeping?",
+    question: "How do I book a taxi?",
     answer:
-      "Because apparently, sleeping is a full-time job and studying is just a side hobby.",
+      "Choose your pickup and drop-off locations, select a ride, and confirm your booking.",
   },
   {
     id: 2,
-    question: "Who ate my food from the fridge?",
+    question: "How can I pay for my ride?",
     answer:
-      "The biggest mystery of PG life. Everyone is innocent, but the food is gone.",
+      "You can pay using the payment methods available when you book your ride.",
   },
   {
     id: 3,
-    question: "Why is the Wi-Fi slow when I need it most?",
+    question: "Can I schedule a ride in advance?",
     answer:
-      "It works perfectly until you open an important lecture or start submitting an assignment.",
+      "Yes, select a future pickup time while booking to schedule your ride.",
   },
   {
     id: 4,
-    question: "How do I get my roommate to clean the room?",
-    answer:
-      "Try asking politely. If that fails, wait for a miracle.",
+    question: "How do I cancel a booking?",
+    answer: "Open your booking details and choose the cancel option.",
   },
   {
     id: 5,
-    question: "Why does everyone wake up late?",
+    question: "Can I change my pickup location?",
     answer:
-      "Because our PG has a strict rule: five more minutes means another one hour.",
+      "You can update your pickup location from your booking details before the ride begins.",
   },
   {
     id: 6,
-    question: "Who finished my Maggi?",
+    question: "How do I contact my driver?",
     answer:
-      "Your roommates know the answer, but nobody is ready to accept responsibility.",
+      "Once a driver is assigned, use the contact option in your booking details.",
   },
   {
     id: 7,
-    question: "How do I study when everyone is playing games?",
+    question: "Can I book a ride for someone else?",
     answer:
-      "Put on your headphones, find some peace, and pretend you are in a library.",
+      "Yes, enter their pickup details and share the ride information with them.",
   },
   {
     id: 8,
-    question: "Why is the electricity gone during summer?",
+    question: "What should I do if I leave something in the taxi?",
     answer:
-      "Maybe the electricity department also needs a vacation.",
+      "Contact customer support with your ride details so they can help you reach the driver.",
   },
   {
     id: 9,
-    question: "Can I survive PG life without friends?",
+    question: "Are fares shown before I book?",
     answer:
-      "Yes, but who will borrow your charger, steal your snacks, and disturb your sleep?",
+      "The estimated fare is shown during booking before you confirm your ride.",
   },
   {
     id: 10,
-    question: "When will I finally become rich?",
+    question: "How do I get help with a ride?",
     answer:
-      "Probably after getting a job, paying your bills, and realizing adult life is expensive.",
+      "Contact customer support and include your booking details for assistance.",
   },
 ];
 
 const FEATURED_PRODUCTS = [
   {
     id: 1,
-    name: "Ram - The gental man",
-    category: "1-Girdfriend",
+    name: "Minimalist Analog Watch",
+    category: "Accessories",
     price: "516.5",
     badge: "New",
     badgeColor: "bg-indigo-600",
-    image: ram,
-   
-
-
-    // image:
-    //   "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80",
   },
   {
     id: 2,
-    name: "Shiva-The aesthetic boy ",
-    category: "10+ Girlfriend",
+    name: "Studio Wireless Headphones",
+    category: "Audio",
     price: "199.00",
     badge: "Sale",
     badgeColor: "bg-rose-600",
-    image: shiva,
-    imagePosition: "object-top",
-
-    // image:
-    //   "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80",
   },
   {
     id: 3,
-    name: "pratiyush-Allrounder",
-    category: "5+Girlfriend",
+    name: "AeroStride Running Shoes",
+    category: "Footwear",
     price: "89.00",
-    image: pratiyush,
-  //   image:
-  //     "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
   },
   {
     id: 4,
-    name: "aditya- The Rangdar",
-    category: "2-Girlfriend",
+    name: "Retro Instant Camera",
+    category: "Photography",
     price: "115.00",
-    image: aditya,
-    imagePosition: "object-top",
-  //   image:
-  //     "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80",
+    image:
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80",
   },
 ];
 
@@ -133,20 +117,20 @@ export default function Home() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-28">
           <div className="max-w-2xl">
             <span className="inline-flex items-center rounded-full bg-white/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-purple-200 ring-1 ring-white/20 backdrop-blur">
-              Official PG Survival Guide
+              Curated Everyday Essentials
             </span>
             <h1 className="mt-5 text-3xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-              Zero sleep, All time gamming , and legendary roommates.
+              Elevate your daily style with modern gear.
             </h1>
             <p className="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed">
-              Welcome to our PG headquarters—where five more minutes means an extra hour, chargers disappear mysteriously, and someone always finishes the fridge snacks.
+              Discover hand-picked accessories, studio audio, footwear, and photography essentials designed for quality and comfort.
             </p>
             <div className="mt-8 flex flex-wrap gap-3 sm:gap-4">
               <Link
                 to="/product"
                 className="w-full sm:w-auto text-center rounded-xl bg-white px-6 py-3 text-sm font-semibold text-indigo-950 shadow-lg hover:bg-slate-100 transition"
               >
-                Meet the Roommates
+                Shop Products
               </Link>
               <Link
                 to="/login-page"
@@ -166,27 +150,27 @@ export default function Home() {
             to="/product"
             className="rounded-2xl bg-white p-6 shadow-sm border border-slate-100 hover:shadow-md hover:-translate-y-0.5 transition"
           >
-            <p className="text-xs font-semibold uppercase tracking-wider text-indigo-600">PG Squad</p>
-            <h2 className="mt-1 text-lg font-bold text-slate-900">Roommate Lineup</h2>
-            <p className="mt-1 text-sm text-slate-600">Check out Ram, Shiva, Pratiyush, and Aditya in all their PG glory.</p>
+            <p className="text-xs font-semibold uppercase tracking-wider text-indigo-600">Collection</p>
+            <h2 className="mt-1 text-lg font-bold text-slate-900">Featured Gear</h2>
+            <p className="mt-1 text-sm text-slate-600">Browse watches, headphones, sneakers, and cameras.</p>
           </Link>
 
           <Link
             to="/about-us"
             className="rounded-2xl bg-white p-6 shadow-sm border border-slate-100 hover:shadow-md hover:-translate-y-0.5 transition"
           >
-            <p className="text-xs font-semibold uppercase tracking-wider text-purple-600">Our PG Story</p>
+            <p className="text-xs font-semibold uppercase tracking-wider text-purple-600">Our Story</p>
             <h2 className="mt-1 text-lg font-bold text-slate-900">About Us</h2>
-            <p className="mt-1 text-sm text-slate-600">How we survive slow Wi-Fi, summer power cuts, and 2 AM hunger.</p>
+            <p className="mt-1 text-sm text-slate-600">Learn what drives our quality-first product curation.</p>
           </Link>
 
           <Link
             to="/contact-us"
             className="rounded-2xl bg-white p-6 shadow-sm border border-slate-100 hover:shadow-md hover:-translate-y-0.5 transition"
           >
-            <p className="text-xs font-semibold uppercase tracking-wider text-sky-600">Snack Police</p>
-            <h2 className="mt-1 text-lg font-bold text-slate-900">Report a Thief</h2>
-            <p className="mt-1 text-sm text-slate-600">Someone ate your Maggi again? File an urgent complaint here.</p>
+            <p className="text-xs font-semibold uppercase tracking-wider text-sky-600">24/7 Support</p>
+            <h2 className="mt-1 text-lg font-bold text-slate-900">Contact Us</h2>
+            <p className="mt-1 text-sm text-slate-600">Questions about an order? Reach out to our team anytime.</p>
           </Link>
         </div>
       </section>
@@ -195,14 +179,14 @@ export default function Home() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-6 sm:mb-8">
           <div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">PG Hall of Fame</h2>
-            <p className="mt-1 text-slate-600">Meet the certified legends of our hostel corridor.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">Trending Products</h2>
+            <p className="mt-1 text-slate-600">Popular picks from our catalog.</p>
           </div>
           <Link
             to="/product"
             className="text-sm font-semibold text-indigo-600 hover:text-indigo-500 transition"
           >
-            View full squad &rarr;
+            View all products &rarr;
           </Link>
         </div>
 
@@ -217,7 +201,7 @@ export default function Home() {
                 <img
                   src={item.image}
                   alt={item.name}
-                  className={`w-full h-full object-cover ${item.imagePosition || "object-center"} group-hover:scale-105 transition-transform duration-500`}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 {item.badge && (
                   <span
@@ -251,15 +235,15 @@ export default function Home() {
         <div className="mx-auto max-w-3xl">
           <div className="text-center mb-10">
             <span className="text-xs font-semibold uppercase tracking-wider text-purple-600">
-              PG Reality Check
+              Help Center
             </span>
             <h2 className="mt-2 text-3xl font-bold text-slate-900 sm:text-4xl">
-              Frequently Asked PG Questions
+              Frequently Asked Questions
             </h2>
             <p className="mt-2 text-slate-600">
-              Honest answers to daily hostel mysteries. Still confused?{" "}
+              Quick answers to common questions. Need more help?{" "}
               <Link to="/contact-us" className="font-semibold text-indigo-600 hover:underline">
-                Blame your roommate
+                Contact support
               </Link>
               .
             </p>

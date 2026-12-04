@@ -21,7 +21,7 @@ export default function Header() {
           alt="Flowbite Logo"
         />
         <span className="self-center text-lg sm:text-xl font-semibold whitespace-nowrap dark:text-white">
-          Rana PG(OG)
+          Mini e-commeres
         </span>
       </Link>
       <div className="flex items-center lg:order-2">
