@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router'
+import images from "../../assets/images.jpg";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -15,7 +16,7 @@ export default function Header() {
     <div className="flex  justify-between items-center mx-auto max-w-screen-xl gap-y-2">
       <Link to="/" className="flex items-center shrink-0">
         <img
-          src="https://flowbite.com/docs/images/logo.svg"
+          src={images}
           className="mr-2 sm:mr-3 h-6 sm:h-9"
           alt="Flowbite Logo"
         />
