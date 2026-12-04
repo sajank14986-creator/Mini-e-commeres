@@ -7,11 +7,11 @@ export default function Header() {
   return (
     <div>
       <header>
-<nav className="fixed top-0 left-0 w-full z-50  px-3 sm:px-4 lg:px-6 py-2.5        bg-white/15 
+<nav className="fixed top-0 left-0 w-full z-50  px-3 sm:px-4 lg:px-6 py-2.5   bg-white/15 
     backdrop-blur-2xl backdrop-saturate-150
-    border border-white/30
+    border border-white/30 
     shadow-[0_8px_32px_0_rgba(0,0,0,0.25),inset_0_1px_1px_0_rgba(255,255,255,0.6),inset_0_-1px_1px_0_rgba(255,255,255,0.15)]
-    text-white rounded-b-2xl ">
+    text-white rounded-b-2xl ">          
     <div className="flex  justify-between items-center mx-auto max-w-screen-xl gap-y-2">
       <Link to="/" className="flex items-center shrink-0">
         <img
@@ -20,7 +20,7 @@ export default function Header() {
           alt="Flowbite Logo"
         />
         <span className="self-center text-lg sm:text-xl font-semibold whitespace-nowrap dark:text-white">
-          Flowbite
+          Ninja coder
         </span>
       </Link>
       <div className="flex items-center lg:order-2">

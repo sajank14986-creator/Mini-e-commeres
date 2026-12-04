@@ -70,7 +70,7 @@ const FEATURED_PRODUCTS = [
     id: 1,
     name: "Minimalist Analog Watch",
     category: "Accessories",
-    price: "$129.00",
+    price: "516.5",
     badge: "New",
     badgeColor: "bg-indigo-600",
     image:
@@ -80,7 +80,7 @@ const FEATURED_PRODUCTS = [
     id: 2,
     name: "Studio Wireless Headphones",
     category: "Audio",
-    price: "$199.00",
+    price: "199.00",
     badge: "Sale",
     badgeColor: "bg-rose-600",
     image:
@@ -90,7 +90,7 @@ const FEATURED_PRODUCTS = [
     id: 3,
     name: "AeroStride Running Shoes",
     category: "Footwear",
-    price: "$89.00",
+    price: "89.00",
     image:
       "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
   },
@@ -98,7 +98,7 @@ const FEATURED_PRODUCTS = [
     id: 4,
     name: "Retro Instant Camera",
     category: "Photography",
-    price: "$115.00",
+    price: "115.00",
     image:
       "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80",
   },
